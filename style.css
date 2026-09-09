@@ -131,6 +131,13 @@ hr.div { border:0; border-top:1px solid var(--rule); margin: 1.8rem 0; }
 .worklist a.t { color: var(--green); }
 .worklist a.t:hover { color: var(--orange); }
 .worklist a.t::after { content:" ≫"; color: var(--orange); font-family: var(--body); }
+
+/* conferences (works) */
+.conflist li { padding: 0.65rem 0; }
+.c-meta { font-family: var(--body); font-size: 0.76rem; color: var(--ink-mut); letter-spacing: 0.02em; }
+.c-title { font-family: var(--serif); font-size: 0.98rem; color: var(--ink); margin: 0.15rem 0 0.1rem; line-height: 1.5; }
+.award { display: inline-block; margin-left: 0.5rem; padding: 0.05rem 0.5rem; border: 1px solid var(--orange); border-radius: 2px; color: var(--orange); font-size: 0.7rem; letter-spacing: 0.04em; }
+.conf-note { font-size: 0.76rem; color: var(--ink-mut); margin-top: 0.5rem; }
 .worklist .d { font-size: 0.85rem; color: var(--ink-soft); margin-top:0.15rem; }
 .wip { font-family: var(--museo); font-size:0.6rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#fff; background: var(--orange-dk); padding:0.1rem 0.4rem; border-radius:3px; margin-left:0.5rem; vertical-align:middle; }
 
