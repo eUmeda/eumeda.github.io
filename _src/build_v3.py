@@ -255,7 +255,7 @@ WORK_ITEMS = [
   {"ja":"研究・教育デモ集", "en":"Research &amp; Teaching Demos"},
   {"ja":"非線形力学系（Strogatz）の分岐・カオス、数理生物モデル、データ可視化のインタラクティブ実装集。",
    "en":"An interactive collection of nonlinear-dynamics (Strogatz) bifurcations and chaos, mathematical-biology models, and data visualizations."}),
- ("https://eumeda.github.io/sire-line-fromEclipse-toSundaySilence/", "sire",
+ ("https://suifudo.com/Eclipse/sire-line/", "sire",
   {"ja":"サラブレッド系統年表", "en":"Thoroughbred Sire-Line Chronicle"},
   {"ja":"Darley Arabian から Equinox までの父系（sire-line）の流れを辿る年表型ビジュアライゼーション。",
    "en":"A timeline visualization tracing the sire-line from the Darley Arabian to Equinox."}),
